@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 00:10:35",
+  "exported_at": "02/12/2026 00:14:20",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 00:10:35",
+    "exported_at": "02/12/2026 00:14:20",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796181024,
+        "last_clock_check": 1796181258,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -912,7 +912,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 2,
@@ -927,7 +927,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 3,
@@ -942,7 +942,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 4,
@@ -957,7 +957,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 5,
@@ -972,7 +972,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 6,
@@ -987,7 +987,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 7,
@@ -1002,7 +1002,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 8,
@@ -1017,7 +1017,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 9,
@@ -1032,7 +1032,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 10,
@@ -1047,7 +1047,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 11,
@@ -1062,7 +1062,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 12,
@@ -1077,7 +1077,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 13,
@@ -1092,7 +1092,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 14,
@@ -1107,7 +1107,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 15,
@@ -1122,7 +1122,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-15",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 16,
@@ -1137,7 +1137,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-16",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 17,
@@ -1152,7 +1152,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-17",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 18,
@@ -1167,7 +1167,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-18",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 19,
@@ -1182,7 +1182,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-19",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 20,
@@ -1197,7 +1197,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-20",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 21,
@@ -1212,7 +1212,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-21",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 22,
@@ -1227,7 +1227,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-22",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 23,
@@ -1242,7 +1242,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-23",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 24,
@@ -1257,7 +1257,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-24",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 25,
@@ -1272,7 +1272,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-25",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 26,
@@ -1287,7 +1287,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-26",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 27,
@@ -1302,7 +1302,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-27",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 28,
@@ -1317,7 +1317,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-28",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 29,
@@ -1332,7 +1332,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-29",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       },
       {
         "id": 30,
@@ -1347,7 +1347,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-30",
         "current_total": 0,
-        "updated_at": "23:58"
+        "updated_at": "00:14"
       }
     ],
     "operating_cashiers": [
@@ -1439,7 +1439,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 00:10:35",
+    "exported_at": "02/12/2026 00:14:20",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
