@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 10:02:23",
+  "exported_at": "02/12/2026 10:12:23",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 10:02:23",
+    "exported_at": "02/12/2026 10:12:23",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796216532,
+        "last_clock_check": 1796217131,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -914,7 +914,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 217,
-        "updated_at": "10:02"
+        "updated_at": "10:12"
       },
       {
         "id": 2,
@@ -1447,7 +1447,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 10:02:23",
+    "exported_at": "02/12/2026 10:12:23",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
