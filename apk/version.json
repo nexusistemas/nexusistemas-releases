@@ -34,8 +34,8 @@
   "lan_ip": "192.168.18.157:8080",
   "manual_force": false,
   "release_notes": "v10.6.35 (Build Homologacao #209): SuperApp NexuSistemas (Teste / Staging).",
-  "server_build": 214,
-  "server_version": "10.6.39",
+  "server_build": 215,
+  "server_version": "10.6.40",
   "sha256": "766710b3f8b78e55d313a7e5c8c15b41f3330eb8e1157a1d30a9325ed2753238",
   "staging_apk": {
     "apk_exists": true,
