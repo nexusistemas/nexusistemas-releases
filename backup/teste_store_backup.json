@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 08:51:23",
+  "exported_at": "02/12/2026 09:01:24",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 08:51:23",
+    "exported_at": "02/12/2026 09:01:24",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796212275,
+        "last_clock_check": 1796212875,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -613,7 +613,7 @@
         "status": "APROVADO",
         "created_at": "07/11/2026 11:50",
         "session_token": "",
-        "session_updated_unix": 1796211666
+        "session_updated_unix": 1796212710
       },
       {
         "id": 1280,
@@ -914,7 +914,7 @@
         "waiter_call": true,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 157,
-        "updated_at": "08:51"
+        "updated_at": "09:01"
       },
       {
         "id": 2,
@@ -1447,7 +1447,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 08:51:23",
+    "exported_at": "02/12/2026 09:01:24",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
