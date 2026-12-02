@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 09:41:57",
+  "exported_at": "02/12/2026 09:42:53",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 09:41:57",
+    "exported_at": "02/12/2026 09:42:53",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796215317,
+        "last_clock_check": 1796215362,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -126,7 +126,7 @@
       "printer_ip": "192.168.1.200",
       "printer_port": 9100,
       "auto_print_on_accept": true,
-      "whatsapp_bot_phase": 1,
+      "whatsapp_bot_phase": 2,
       "whatsapp_auto_reply_enabled": false,
       "whatsapp_auto_order_notify": false,
       "whatsapp_auto_reply_cooldown_hours": 3,
@@ -225,8 +225,8 @@
       "is_open_now": true,
       "closed_reason_message": "",
       "today_hours_label": "Quarta-feira: 18:00 às 23:30 (Aberto Manualmente)",
-      "ai_order_bot_enabled": false,
-      "ai_enabled": false,
+      "ai_order_bot_enabled": true,
+      "ai_enabled": true,
       "ai_provider": "GEMINI_2_5_FLASH",
       "ai_api_key": "",
       "ai_can_create_orders": true,
@@ -613,7 +613,7 @@
         "status": "APROVADO",
         "created_at": "07/11/2026 11:50",
         "session_token": "",
-        "session_updated_unix": 1796214649
+        "session_updated_unix": 1796215326
       },
       {
         "id": 1280,
@@ -914,7 +914,7 @@
         "waiter_call": true,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 157,
-        "updated_at": "09:41"
+        "updated_at": "09:42"
       },
       {
         "id": 2,
@@ -1427,7 +1427,7 @@
       "kiosk_highlights_config": "{\"enabled\":false,\"show_highlight_category\":true,\"show_in_delivery\":true,\"idle_timeout_sec\":80,\"idle_timeout_seconds\":80,\"slide_duration_sec\":5,\"slide_duration_seconds\":5,\"brightness_percent\":50,\"dimmer_brightness_percent\":50,\"items\":[],\"featured_product_ids\":[74],\"version\":\"kh-a3545792cc4b7895\",\"updated_at\":\"2026-11-30 14:41:39\"}",
       "kiosk_highlights_version": "kh-a3545792cc4b7895",
       "motoboy_registers_cleared_manual": "",
-      "operational_settings_updated_at": "2026-12-02T06:13:41-03:00",
+      "operational_settings_updated_at": "2026-12-02T09:42:53-03:00",
       "server_autostart_enabled": "false",
       "service_fee_pct": "10.00",
       "store_address": "",
@@ -1447,7 +1447,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 09:41:57",
+    "exported_at": "02/12/2026 09:42:53",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
