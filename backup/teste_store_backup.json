@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 01:17:26",
+  "exported_at": "02/12/2026 01:27:26",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 01:17:26",
+    "exported_at": "02/12/2026 01:27:26",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796185035,
+        "last_clock_check": 1796185635,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -559,13 +559,25 @@
       {
         "id": 15,
         "name": "Gerente Teste",
-        "username": "gerente_e2",
+        "username": "gerenteteste",
         "pin": "9876",
         "role": "ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
         "created_at": "01/12/2026 18:27",
+        "session_token": ""
+      },
+      {
+        "id": 16,
+        "name": "Operador Caixa",
+        "username": "caixateste",
+        "pin": "2299",
+        "role": "CAIXA",
+        "table_number": 0,
+        "active": true,
+        "status": "APROVADO",
+        "created_at": "02/12/2026 01:24",
         "session_token": ""
       },
       {
@@ -582,7 +594,7 @@
       },
       {
         "id": 1197,
-        "name": "NexuSistemas (Desenvolvedor Master)",
+        "name": "NEXUSISTEMAS (DESENVOLVEDOR MASTER)",
         "username": "nexus",
         "pin": "187199718",
         "role": "SUPER_ADMIN",
@@ -912,7 +924,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 112,
-        "updated_at": "01:17"
+        "updated_at": "01:27"
       },
       {
         "id": 2,
@@ -1439,7 +1451,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 01:17:26",
+    "exported_at": "02/12/2026 01:27:26",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
