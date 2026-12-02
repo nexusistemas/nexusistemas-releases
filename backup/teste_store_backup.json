@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 00:00:37",
+  "exported_at": "02/12/2026 00:01:05",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 00:00:37",
+    "exported_at": "02/12/2026 00:01:05",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796180431,
+        "last_clock_check": 1796180456,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -1427,7 +1427,7 @@
       "motoboy_registers_cleared_manual": "",
       "operational_settings_updated_at": "2026-12-02T00:00:31-03:00",
       "service_fee_pct": "10.00",
-      "superadmin_cloud_updated_unix": "1794347658",
+      "superadmin_cloud_updated_unix": "1795720986",
       "superadmin_pin_187199718_migrated": "1"
     },
     "aux_files": {
@@ -1439,7 +1439,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 00:00:37",
+    "exported_at": "02/12/2026 00:01:05",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
