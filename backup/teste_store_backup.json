@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 00:14:20",
+  "exported_at": "02/12/2026 00:19:38",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 00:14:20",
+    "exported_at": "02/12/2026 00:19:38",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796181258,
+        "last_clock_check": 1796181576,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -259,7 +259,7 @@
       "drinks_station_id": "UTIL_BAR_535",
       "extra_column_name": "Bebidas",
       "default_printer_station_id": "",
-      "default_expedicao_dest": "NORMAL",
+      "default_expedicao_dest": "EXTRA",
       "internal_split_mixed_orders": false,
       "external_skip_prep_extra_only": false,
       "print_bar_on_counter": false,
@@ -487,9 +487,9 @@
       {
         "category_id": 180,
         "category_name": "Espetos",
-        "printer_station_id": "COZINHA_CHAPA",
-        "printer_station_name": "🍔 Cozinha — Lanches \u0026 Chapa [Papel Cortado Separado]",
-        "printer_name": "🍔 Cozinha — Lanches \u0026 Chapa [Papel Cortado Separado]"
+        "printer_station_id": "UTIL_IMPRESSORA_COZINHA_LAN_418",
+        "printer_station_name": "Impressora Cozinha (Lanches)",
+        "printer_name": "Impressora Cozinha (Lanches)"
       },
       {
         "category_id": 134,
@@ -508,16 +508,16 @@
       {
         "category_id": 182,
         "category_name": "Cervejas Lata",
-        "printer_station_id": "COZINHA_CHAPA",
-        "printer_station_name": "🍔 Cozinha — Lanches \u0026 Chapa [Papel Cortado Separado]",
-        "printer_name": "🍔 Cozinha — Lanches \u0026 Chapa [Papel Cortado Separado]"
+        "printer_station_id": "UTIL_BAR_535",
+        "printer_station_name": "bar",
+        "printer_name": "bar"
       },
       {
         "category_id": 139,
         "category_name": "Lanches Convencionais",
-        "printer_station_id": "UTIL_IMPRESSORA_COZINHA_LAN_418",
-        "printer_station_name": "Impressora Cozinha (Lanches)",
-        "printer_name": "Impressora Cozinha (Lanches)"
+        "printer_station_id": "UTIL_BAR_535",
+        "printer_station_name": "bar",
+        "printer_name": "bar"
       },
       {
         "category_id": 183,
@@ -904,15 +904,15 @@
         "number": 1,
         "label": "MESA 01",
         "complement": "",
-        "origin_prefix": "",
-        "is_kiosk": true,
+        "origin_prefix": "[Q]",
+        "is_kiosk": false,
         "is_custom": false,
-        "active": false,
-        "status": "LIVRE",
+        "active": true,
+        "status": "OCUPADA",
         "waiter_call": false,
-        "qr_token": "",
-        "current_total": 0,
-        "updated_at": "00:14"
+        "qr_token": "NEXUS-MESA-01",
+        "current_total": 78,
+        "updated_at": "00:19"
       },
       {
         "id": 2,
@@ -1425,7 +1425,7 @@
       "kiosk_highlights_config": "{\"enabled\":false,\"show_highlight_category\":true,\"show_in_delivery\":true,\"idle_timeout_sec\":80,\"idle_timeout_seconds\":80,\"slide_duration_sec\":5,\"slide_duration_seconds\":5,\"brightness_percent\":50,\"dimmer_brightness_percent\":50,\"items\":[],\"featured_product_ids\":[74],\"version\":\"kh-a3545792cc4b7895\",\"updated_at\":\"2026-11-30 14:41:39\"}",
       "kiosk_highlights_version": "kh-a3545792cc4b7895",
       "motoboy_registers_cleared_manual": "",
-      "operational_settings_updated_at": "2026-12-02T00:00:31-03:00",
+      "operational_settings_updated_at": "2026-12-02T00:19:38-03:00",
       "service_fee_pct": "10.00",
       "superadmin_cloud_updated_unix": "1795720986",
       "superadmin_pin_187199718_migrated": "1"
@@ -1439,7 +1439,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 00:14:20",
+    "exported_at": "02/12/2026 00:19:38",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
