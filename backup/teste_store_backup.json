@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 00:19:38",
+  "exported_at": "02/12/2026 00:24:48",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 00:19:38",
+    "exported_at": "02/12/2026 00:24:48",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796181576,
+        "last_clock_check": 1796181876,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -259,9 +259,9 @@
       "drinks_station_id": "UTIL_BAR_535",
       "extra_column_name": "Bebidas",
       "default_printer_station_id": "",
-      "default_expedicao_dest": "EXTRA",
-      "internal_split_mixed_orders": false,
-      "external_skip_prep_extra_only": false,
+      "default_expedicao_dest": "NORMAL",
+      "internal_split_mixed_orders": true,
+      "external_skip_prep_extra_only": true,
       "print_bar_on_counter": false,
       "print_bar_on_delivery": false,
       "bot_msg_welcome": "👋 *Olá, {cliente}! Seja bem-vindo(a) ao {loja}!*\n\nFaça seu pedido com facilidade e rapidez pelo nosso Cardápio Digital:\n👉 {link_cardapio}\n\nAssim que finalizar, você receberá a confirmação e as atualizações do seu pedido por aqui em tempo real! ✨",
@@ -911,8 +911,8 @@
         "status": "OCUPADA",
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-01",
-        "current_total": 78,
-        "updated_at": "00:19"
+        "current_total": 112,
+        "updated_at": "00:24"
       },
       {
         "id": 2,
@@ -1425,7 +1425,7 @@
       "kiosk_highlights_config": "{\"enabled\":false,\"show_highlight_category\":true,\"show_in_delivery\":true,\"idle_timeout_sec\":80,\"idle_timeout_seconds\":80,\"slide_duration_sec\":5,\"slide_duration_seconds\":5,\"brightness_percent\":50,\"dimmer_brightness_percent\":50,\"items\":[],\"featured_product_ids\":[74],\"version\":\"kh-a3545792cc4b7895\",\"updated_at\":\"2026-11-30 14:41:39\"}",
       "kiosk_highlights_version": "kh-a3545792cc4b7895",
       "motoboy_registers_cleared_manual": "",
-      "operational_settings_updated_at": "2026-12-02T00:19:38-03:00",
+      "operational_settings_updated_at": "2026-12-02T00:19:52-03:00",
       "service_fee_pct": "10.00",
       "superadmin_cloud_updated_unix": "1795720986",
       "superadmin_pin_187199718_migrated": "1"
@@ -1439,7 +1439,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 00:19:38",
+    "exported_at": "02/12/2026 00:24:48",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
