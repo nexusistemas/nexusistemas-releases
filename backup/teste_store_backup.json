@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "01/12/2026 23:58:47",
+  "exported_at": "02/12/2026 00:00:06",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "01/12/2026 23:58:47",
+    "exported_at": "02/12/2026 00:00:06",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796180326,
+        "last_clock_check": 1796180393,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -224,7 +224,7 @@
       },
       "is_open_now": true,
       "closed_reason_message": "",
-      "today_hours_label": "Terça-feira: 18:00 às 23:30 (Aberto Manualmente)",
+      "today_hours_label": "Quarta-feira: 18:00 às 23:30 (Aberto Manualmente)",
       "ai_order_bot_enabled": false,
       "ai_enabled": false,
       "ai_provider": "GEMINI_2_5_FLASH",
@@ -1382,7 +1382,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "01/12/2026 23:58:47",
+    "exported_at": "02/12/2026 00:00:06",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
@@ -1403,16 +1403,16 @@
   },
   "cloud_config": {
     "cloud_enabled": true,
-    "store_slug": "espetinhodupezao",
-    "store_name": "Espetinho Dú Pezão",
+    "store_slug": "teste",
+    "store_name": "teste",
     "worker_base_url": "https://sync.nexusistemas.app.br",
     "cdn_base_url": "https://cdn.nexusistemas.app.br",
-    "catalog_url": "https://cdn.nexusistemas.app.br/lojas/espetinhodupezao/cardapio.json",
-    "store_sync_token": "9b273cb225c126c08a6570236fc4c169b3cab8f690c3912318984b0904c631a8",
+    "catalog_url": "https://cdn.nexusistemas.app.br/lojas/teste/cardapio.json",
+    "store_sync_token": "ddc59f7bb03155b0af35091996b195e337e2d3fe9824c07dec849f6d432f946c",
     "production_machine_id": "7f363e24-b266-4ee5-93e5-3f5568f70ad1",
     "r2_bucket": "nexus-public",
     "d1_database_name": "nexus-cloud-db",
     "d1_database_id": "0dda557b-7b0b-49a1-b1d2-b00c11fb2882",
-    "updated_at": "2026-12-01T21:57:46Z"
+    "updated_at": "2026-12-02T03:00:02Z"
   }
 }
