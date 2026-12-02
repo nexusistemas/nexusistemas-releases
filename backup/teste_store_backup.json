@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 07:59:53",
+  "exported_at": "02/12/2026 08:07:52",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 07:59:53",
+    "exported_at": "02/12/2026 08:07:52",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -105,7 +105,7 @@
       "superapp_url": "https://teste.nexusistemas.app.br/app",
       "table_token_prefix": "NEXUS",
       "environment_mode": "master_dev",
-      "installed_version": "v10.6.36",
+      "installed_version": "v10.6.37",
       "license": {
         "license_key": "NEXUS-ANUAL-DEFAULT",
         "client_name": "Cliente NexuSistemas",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796209186,
+        "last_clock_check": 1796209671,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -613,7 +613,7 @@
         "status": "APROVADO",
         "created_at": "07/11/2026 11:50",
         "session_token": "",
-        "session_updated_unix": 1796202646
+        "session_updated_unix": 1796209601
       },
       {
         "id": 1280,
@@ -936,7 +936,7 @@
         "waiter_call": true,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 157,
-        "updated_at": "07:59"
+        "updated_at": "08:07"
       },
       {
         "id": 2,
@@ -951,7 +951,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 3,
@@ -966,7 +966,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 4,
@@ -981,7 +981,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 5,
@@ -996,7 +996,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 6,
@@ -1011,7 +1011,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 7,
@@ -1026,7 +1026,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 8,
@@ -1041,7 +1041,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 9,
@@ -1056,7 +1056,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 10,
@@ -1071,7 +1071,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 11,
@@ -1086,7 +1086,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 12,
@@ -1101,7 +1101,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 13,
@@ -1116,7 +1116,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 14,
@@ -1131,7 +1131,7 @@
         "waiter_call": false,
         "qr_token": "",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 15,
@@ -1146,7 +1146,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-15",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 16,
@@ -1161,7 +1161,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-16",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 17,
@@ -1176,7 +1176,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-17",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 18,
@@ -1191,7 +1191,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-18",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 19,
@@ -1206,7 +1206,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-19",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 20,
@@ -1221,7 +1221,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-20",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 21,
@@ -1236,7 +1236,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-21",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 22,
@@ -1251,7 +1251,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-22",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 23,
@@ -1266,7 +1266,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-23",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 24,
@@ -1281,7 +1281,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-24",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 25,
@@ -1296,7 +1296,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-25",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 26,
@@ -1311,7 +1311,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-26",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 27,
@@ -1326,7 +1326,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-27",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 28,
@@ -1341,7 +1341,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-28",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 29,
@@ -1356,7 +1356,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-29",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       },
       {
         "id": 30,
@@ -1371,7 +1371,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-30",
         "current_total": 0,
-        "updated_at": "07:17"
+        "updated_at": "08:07"
       }
     ],
     "operating_cashiers": [
@@ -1444,8 +1444,8 @@
       "apk_version_code": "209",
       "default_delivery_fee": "4.00",
       "enable_service_fee": "1",
-      "installed_version": "v10.6.36",
-      "installed_version_code": "210",
+      "installed_version": "v10.6.37",
+      "installed_version_code": "212",
       "kiosk_highlights_config": "{\"enabled\":false,\"show_highlight_category\":true,\"show_in_delivery\":true,\"idle_timeout_sec\":80,\"idle_timeout_seconds\":80,\"slide_duration_sec\":5,\"slide_duration_seconds\":5,\"brightness_percent\":50,\"dimmer_brightness_percent\":50,\"items\":[],\"featured_product_ids\":[74],\"version\":\"kh-a3545792cc4b7895\",\"updated_at\":\"2026-11-30 14:41:39\"}",
       "kiosk_highlights_version": "kh-a3545792cc4b7895",
       "motoboy_registers_cleared_manual": "",
@@ -1463,7 +1463,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 07:59:53",
+    "exported_at": "02/12/2026 08:07:52",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
