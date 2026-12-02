@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 07:19:45",
+  "exported_at": "02/12/2026 07:20:18",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 07:19:45",
+    "exported_at": "02/12/2026 07:20:18",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796206771,
+        "last_clock_check": 1796206816,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -934,7 +934,7 @@
         "waiter_call": false,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 112,
-        "updated_at": "07:19"
+        "updated_at": "07:20"
       },
       {
         "id": 2,
@@ -1438,8 +1438,8 @@
     },
     "config_kv": {
       "allow_staff_edit_delivery_fee": "1",
-      "apk_version": "10.6.31",
-      "apk_version_code": "203",
+      "apk_version": "10.6.35",
+      "apk_version_code": "209",
       "default_delivery_fee": "4.00",
       "enable_service_fee": "1",
       "installed_version": "v10.6.36",
@@ -1461,7 +1461,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 07:19:45",
+    "exported_at": "02/12/2026 07:20:18",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
