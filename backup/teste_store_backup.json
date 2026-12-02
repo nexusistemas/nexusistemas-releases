@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 08:40:59",
+  "exported_at": "02/12/2026 08:51:23",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 08:40:59",
+    "exported_at": "02/12/2026 08:51:23",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796211659,
+        "last_clock_check": 1796212275,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -613,7 +613,7 @@
         "status": "APROVADO",
         "created_at": "07/11/2026 11:50",
         "session_token": "",
-        "session_updated_unix": 1796211117
+        "session_updated_unix": 1796211666
       },
       {
         "id": 1280,
@@ -726,30 +726,6 @@
         "session_token": "sess-1655-1796210694387435600",
         "device_id": "dev-bbfdb939-ee22-4f45-a6e5-0f542c6f936f",
         "session_updated_unix": 1796210694
-      },
-      {
-        "id": 1656,
-        "name": "Júlio César da Silva",
-        "username": "julio",
-        "pin": "9999",
-        "role": "ADMIN",
-        "table_number": 0,
-        "active": true,
-        "status": "APROVADO",
-        "created_at": "01/12/2026 23:45:23",
-        "session_token": ""
-      },
-      {
-        "id": 1657,
-        "name": "Marília Petita",
-        "username": "marilia",
-        "pin": "9999",
-        "role": "ADMIN",
-        "table_number": 0,
-        "active": true,
-        "status": "APROVADO",
-        "created_at": "01/12/2026 23:45:23",
-        "session_token": ""
       },
       {
         "id": 1,
@@ -938,7 +914,7 @@
         "waiter_call": true,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 157,
-        "updated_at": "08:40"
+        "updated_at": "08:51"
       },
       {
         "id": 2,
@@ -1471,7 +1447,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 08:40:59",
+    "exported_at": "02/12/2026 08:51:23",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
