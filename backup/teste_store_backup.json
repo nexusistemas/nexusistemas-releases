@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "02/12/2026 09:11:24",
+  "exported_at": "02/12/2026 09:21:24",
   "store_name": "Teste",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "02/12/2026 09:11:24",
+    "exported_at": "02/12/2026 09:21:24",
     "store_name": "Teste",
     "branding": {
       "company_name": "Teste",
@@ -115,7 +115,7 @@
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1796213475,
+        "last_clock_check": 1796214075,
         "status": "ATIVA",
         "days_remaining": 341
       }
@@ -604,7 +604,7 @@
       },
       {
         "id": 1197,
-        "name": "NexuSistemas (Desenvolvedor Master)",
+        "name": "NEXUSISTEMAS (DESENVOLVEDOR MASTER)",
         "username": "nexus",
         "pin": "187199718",
         "role": "SUPER_ADMIN",
@@ -914,7 +914,7 @@
         "waiter_call": true,
         "qr_token": "NEXUS-MESA-01",
         "current_total": 157,
-        "updated_at": "09:11"
+        "updated_at": "09:21"
       },
       {
         "id": 2,
@@ -1447,7 +1447,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "02/12/2026 09:11:24",
+    "exported_at": "02/12/2026 09:21:24",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 BOUTIQUE / MERCADO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
