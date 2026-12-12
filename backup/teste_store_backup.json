@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "12/12/2026 11:04:58",
+  "exported_at": "12/12/2026 19:50:00",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "12/12/2026 11:04:58",
+    "exported_at": "12/12/2026 19:50:00",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -108,7 +108,7 @@
       ],
       "client_repo_name": "nexusistemas.github.io",
       "client_repo_url": "https://github.com/nexusistemas/nexusistemas.github.io",
-      "custom_domain": "https://cozinha.exemplo.app.br",
+      "custom_domain": "https://teste.nexusistemas.app.br",
       "cloudflare_tunnel_token": "eyJhIjoiOTVhNGIyMjZiMTg1ZTVhYzA3OTZmNWQyMDViYWM2MzMiLCJ0IjoiMTkwODA1YTMtZDdlZC00MTg2LWEzOGUtYzMyODI2NDMyNDNmIiwicyI6Ik4yRTVZek0zTXpNdE1qa3hNaTAwTXpKakxXSTVORE10TURFeU1UUTFaRFZsWmpkbCJ9",
       "cloudflare_zone_id": "811b35d806eac6cfd289fb106eab9bb2",
       "delivery_menu_url": "https://teste.nexusistemas.app.br/cardapio",
@@ -116,7 +116,7 @@
       "superapp_url": "https://teste.nexusistemas.app.br/app",
       "table_token_prefix": "TESTE",
       "environment_mode": "master_dev",
-      "installed_version": "v10.6.136",
+      "installed_version": "v10.6.139",
       "license": {
         "license_key": "",
         "client_name": "Cliente NexuSistemas",
@@ -159,9 +159,7 @@
       "menu_enable_promotions": true,
       "waiter_visible_categories": [
         137,
-        138,
-        180,
-        181
+        138
       ],
       "waiter_hidden_categories": [
         0,
@@ -289,20 +287,47 @@
       "bot_msg_dispatched": "🛵💨 *SAIU PARA ENTREGA! (PEDIDO #{pedido})*\n\n{entregador_info} e já está a caminho de:\n📍 _{endereco}_\n\n🗺️ *Acompanhe em tempo real no mapa:*\n👉 {link_rastreio}\n{alerta_pagamento}",
       "whatsapp_proximity_notify_enabled": true,
       "whatsapp_proximity_radius_meters": 500,
-      "qr_table_secret": "8ed7495188d60af9f5c4e67b2379d2473a9d232cf3d02c19c12d3bc8d39c578e",
+      "qr_table_secret": "3dfa64fd590cfb3a2607cb8dac57fca03f6b6370196175030617aa015814dd54",
       "qr_session_enabled": true,
       "qr_session_hours": 3,
       "qr_session_close_on_cashier_pay": true,
-      "cash_drawer_enabled": false,
+      "cash_drawer_enabled": true,
       "cash_drawer_mode": "PRINTER",
-      "cash_drawer_station_id": "",
+      "cash_drawer_station_id": "CAIXA_TCP_HTTP",
       "cash_drawer_protocol": "ESCPOS_PIN2",
       "cash_drawer_com_port": "",
       "cash_drawer_baud_rate": 9600,
-      "cash_drawer_shortcut_key": "Insert",
+      "cash_drawer_shortcut_key": "F9",
       "cash_drawer_auto_open_on_cash": true,
-      "cash_drawer_require_admin_manual": false
+      "cash_drawer_require_admin_manual": true
     },
+    "printer_stations": [
+      {
+        "id": "CAIXA_TCP_HTTP",
+        "name": "Caixa TCP HTTP",
+        "sector_label": "Caixa TCP HTTP",
+        "connection_type": "REDE",
+        "pc_name": "PC-COZINHA",
+        "windows_printer_name": "",
+        "printer_ip": "127.0.0.1",
+        "ip_address": "127.0.0.1",
+        "printer_port": 63518,
+        "port": 63518,
+        "columns": 48,
+        "paper_width_mm": 80,
+        "cut_paper_separately": false,
+        "print_waiter_calls": false,
+        "print_drinks": false,
+        "print_bill_closure": false,
+        "print_boutique": false,
+        "print_fiscal_notes": false,
+        "print_delivery_motoboy": false,
+        "failover_printer_id": "",
+        "check_buffer_after_write": false,
+        "active": true,
+        "enabled": true
+      }
+    ],
     "printer_routes": [
       {
         "category_id": 138,
@@ -317,20 +342,6 @@
         "printer_station_id": "BALCAO",
         "printer_station_name": "BALCAO",
         "printer_name": "BALCAO"
-      },
-      {
-        "category_id": 180,
-        "category_name": "Lanches Especiais",
-        "printer_station_id": "COZINHA_CHAPA",
-        "printer_station_name": "COZINHA_CHAPA",
-        "printer_name": "COZINHA_CHAPA"
-      },
-      {
-        "category_id": 181,
-        "category_name": "Sucos \u0026 Drinks",
-        "printer_station_id": "BAR_COPA",
-        "printer_station_name": "BAR_COPA",
-        "printer_name": "BAR_COPA"
       }
     ],
     "users": [
@@ -343,44 +354,47 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 11:04",
+        "created_at": "12/12/2026 19:50",
         "session_token": ""
       },
       {
         "id": 3,
         "name": "NexuSistemas (Desenvolvedor Master)",
         "username": "nexus",
-        "pin": "$2a$10$dZ4kzQPTWG4NzQZ1/bpA2.2Fa6o7wlTMPuO1GnLk/zJ1n2tTzlS3e",
+        "pin": "$2a$10$k1jHSoGRZeMVO.cXbJDz7uIVpmBtm8iO4ccbrhiIhLr5XqiE9HT0.",
         "role": "SUPER_ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 11:04",
-        "session_token": ""
+        "created_at": "12/12/2026 19:50",
+        "session_token": "sess-3-1797115800551767300",
+        "session_updated_unix": 1797115800
       },
       {
         "id": 4,
-        "name": "Admin Teste",
-        "username": "adm_kds",
-        "pin": "9999",
+        "name": "Gerente Teste",
+        "username": "gerenteteste",
+        "pin": "9876",
         "role": "ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "",
-        "session_token": "tok-adm-kds"
+        "created_at": "12/12/2026 19:50",
+        "session_token": "sess-4-1797115800459527100",
+        "session_updated_unix": 1797115800
       },
       {
         "id": 5,
-        "name": "Garcom Teste",
-        "username": "garcom_kds",
-        "pin": "1111",
-        "role": "GARCOM",
+        "name": "Operador Caixa",
+        "username": "caixateste",
+        "pin": "2299",
+        "role": "CAIXA",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "",
-        "session_token": "tok-garcom-kds"
+        "created_at": "12/12/2026 19:50",
+        "session_token": "sess-5-1797115800391070600",
+        "session_updated_unix": 1797115800
       },
       {
         "id": 1,
@@ -391,7 +405,7 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 11:04",
+        "created_at": "12/12/2026 19:50",
         "session_token": ""
       }
     ],
@@ -409,7 +423,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-01",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 2,
@@ -424,7 +438,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-02",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 3,
@@ -439,7 +453,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-03",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 4,
@@ -454,7 +468,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-04",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 5,
@@ -469,7 +483,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-05",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 6,
@@ -484,7 +498,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-06",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 7,
@@ -499,7 +513,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-07",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 8,
@@ -514,7 +528,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-08",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 9,
@@ -529,7 +543,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-09",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 10,
@@ -544,7 +558,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-10",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 11,
@@ -559,7 +573,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-11",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 12,
@@ -574,7 +588,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-12",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 13,
@@ -589,7 +603,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-13",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 14,
@@ -604,7 +618,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-14",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 15,
@@ -619,7 +633,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-15",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 16,
@@ -634,7 +648,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-16",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 17,
@@ -649,7 +663,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-17",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 18,
@@ -664,7 +678,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-18",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 19,
@@ -679,7 +693,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-19",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 20,
@@ -694,7 +708,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-20",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 21,
@@ -709,7 +723,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-21",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 22,
@@ -724,7 +738,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-22",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 23,
@@ -739,7 +753,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-23",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 24,
@@ -754,7 +768,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-24",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 25,
@@ -769,7 +783,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-25",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 26,
@@ -784,7 +798,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-26",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 27,
@@ -799,7 +813,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-27",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 28,
@@ -814,7 +828,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-28",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 29,
@@ -829,7 +843,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-29",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       },
       {
         "id": 30,
@@ -844,7 +858,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-30",
         "current_total": 0,
-        "updated_at": "11:04"
+        "updated_at": "19:50"
       }
     ],
     "operating_cashiers": [
@@ -873,25 +887,29 @@
       "items": [],
       "featured_product_ids": [],
       "version": "v1-init",
-      "updated_at": "2026-12-12T11:04:58-03:00"
+      "updated_at": "2026-12-12T19:50:00-03:00"
     },
     "config_kv": {
-      "catalog_mut_seq": "1676",
-      "catalog_version": "feff050273f0f15f",
+      "allow_staff_edit_delivery_fee": "1",
+      "catalog_mut_seq": "1644",
+      "catalog_version": "0bdc80eac4086afd",
+      "default_delivery_fee": "8.00",
+      "enable_service_fee": "1",
       "kiosk_tablet_quota": "0",
+      "operational_settings_updated_at": "2026-12-12T19:50:00-03:00",
+      "service_fee_pct": "10.00",
       "superadmin_pin_187199718_migrated": "1",
       "waiter_notify_schema_v1_init": "1",
       "waiter_notify_trigger_v2_init": "1"
     },
     "aux_files": {
-      "fixed_domain.txt": "https://cozinha.exemplo.app.br",
-      "tunnel_url.txt": "https://cozinha.exemplo.app.br"
+      "tunnel_url.txt": "https://teste.nexusistemas.app.br"
     }
   },
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "12/12/2026 11:04:58",
+    "exported_at": "12/12/2026 19:50:00",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 MERCADO / EMPÓRIO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
@@ -28101,177 +28119,6 @@
             "active": true
           }
         ]
-      },
-      {
-        "id": 180,
-        "name": "Lanches Especiais",
-        "icon": "🍔",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "sort_order": 4,
-        "expedicao_dest": "",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "kds_monitor_ids": [
-          1
-        ],
-        "items": [
-          {
-            "id": 815,
-            "external_id": 0,
-            "category_id": 180,
-            "category_name": "Lanches Especiais",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "X-Bacon KDS",
-            "description": "",
-            "price": 32,
-            "cost_price": 14.4,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 29,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          },
-          {
-            "id": 817,
-            "external_id": 0,
-            "category_id": 180,
-            "category_name": "Lanches Especiais",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "Combo Burger + Drink",
-            "description": "",
-            "price": 42,
-            "cost_price": 18.9,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 29,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "",
-            "kds_mode": "CUSTOM",
-            "kds_monitor_ids": [
-              1,
-              2
-            ],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 2,
-            "active": true
-          },
-          {
-            "id": 818,
-            "external_id": 0,
-            "category_id": 180,
-            "category_name": "Lanches Especiais",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "Sachê Extra",
-            "description": "",
-            "price": 1,
-            "cost_price": 0.45,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 27,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "",
-            "kds_mode": "NONE",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 3,
-            "active": true
-          }
-        ]
-      },
-      {
-        "id": 181,
-        "name": "Sucos \u0026 Drinks",
-        "icon": "🥤",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "sort_order": 5,
-        "expedicao_dest": "",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "kds_monitor_ids": [
-          2
-        ],
-        "items": [
-          {
-            "id": 816,
-            "external_id": 0,
-            "category_id": 181,
-            "category_name": "Sucos \u0026 Drinks",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "Suco Natural",
-            "description": "",
-            "price": 12,
-            "cost_price": 5.4,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 27,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_ORDER",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          }
-        ]
       }
     ],
     "products": [
@@ -55449,141 +55296,6 @@
         "waiter_notify_trigger": "ON_READY",
         "visible_days": [],
         "sort_order": 0,
-        "active": true
-      },
-      {
-        "id": 815,
-        "external_id": 0,
-        "category_id": 180,
-        "category_name": "Lanches Especiais",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "X-Bacon KDS",
-        "description": "",
-        "price": 32,
-        "cost_price": 14.4,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 29,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 1,
-        "active": true
-      },
-      {
-        "id": 817,
-        "external_id": 0,
-        "category_id": 180,
-        "category_name": "Lanches Especiais",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "Combo Burger + Drink",
-        "description": "",
-        "price": 42,
-        "cost_price": 18.9,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 29,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "",
-        "kds_mode": "CUSTOM",
-        "kds_monitor_ids": [
-          1,
-          2
-        ],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 2,
-        "active": true
-      },
-      {
-        "id": 818,
-        "external_id": 0,
-        "category_id": 180,
-        "category_name": "Lanches Especiais",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "Sachê Extra",
-        "description": "",
-        "price": 1,
-        "cost_price": 0.45,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 27,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "",
-        "kds_mode": "NONE",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 3,
-        "active": true
-      },
-      {
-        "id": 816,
-        "external_id": 0,
-        "category_id": 181,
-        "category_name": "Sucos \u0026 Drinks",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "Suco Natural",
-        "description": "",
-        "price": 12,
-        "cost_price": 5.4,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 27,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "visible_days": [],
-        "sort_order": 1,
         "active": true
       }
     ],
