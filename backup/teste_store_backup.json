@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "12/12/2026 01:14:18",
+  "exported_at": "12/12/2026 02:36:14",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "12/12/2026 01:14:18",
+    "exported_at": "12/12/2026 02:36:14",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -114,17 +114,17 @@
       "superapp_url": "https://teste.nexusistemas.app.br/app",
       "table_token_prefix": "TESTE",
       "environment_mode": "master_dev",
-      "installed_version": "v10.6.133",
+      "installed_version": "v10.6.135",
       "license": {
         "license_key": "NEXUS-ANUAL-DEFAULT",
         "client_name": "Cliente NexuSistemas",
         "plan_type": "ANUAL",
-        "expires_at": 1828584858,
-        "expires_at_label": "12/12/2027 01:14",
+        "expires_at": 1828589774,
+        "expires_at_label": "12/12/2027 02:36",
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1797048858,
+        "last_clock_check": 1797053774,
         "status": "ATIVA",
         "days_remaining": 365
       }
@@ -284,7 +284,7 @@
       "bot_msg_dispatched": "🛵💨 *SAIU PARA ENTREGA! (PEDIDO #{pedido})*\n\n{entregador_info} e já está a caminho de:\n📍 _{endereco}_\n\n🗺️ *Acompanhe em tempo real no mapa:*\n👉 {link_rastreio}\n{alerta_pagamento}",
       "whatsapp_proximity_notify_enabled": true,
       "whatsapp_proximity_radius_meters": 500,
-      "qr_table_secret": "a9e708109a3ba7cc9559b8c98e3c09606c6df1fccbe33af49e1fc1099ec70b49",
+      "qr_table_secret": "c67de4cc609e695b6e1fb3b05549af54e8845d72276217ac5029855a9e321fc4",
       "qr_session_enabled": true,
       "qr_session_hours": 3,
       "qr_session_close_on_cashier_pay": true,
@@ -308,8 +308,8 @@
         "windows_printer_name": "",
         "printer_ip": "127.0.0.1",
         "ip_address": "127.0.0.1",
-        "printer_port": 62940,
-        "port": 62940,
+        "printer_port": 50367,
+        "port": 50367,
         "columns": 48,
         "paper_width_mm": 80,
         "cut_paper_separately": false,
@@ -351,7 +351,7 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 01:14",
+        "created_at": "12/12/2026 02:36",
         "session_token": ""
       },
       {
@@ -363,9 +363,9 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 01:14",
-        "session_token": "sess-3-1797048858270980100",
-        "session_updated_unix": 1797048858
+        "created_at": "12/12/2026 02:36",
+        "session_token": "sess-3-1797053774850164100",
+        "session_updated_unix": 1797053774
       },
       {
         "id": 4,
@@ -376,9 +376,9 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 01:14",
-        "session_token": "sess-4-1797048858270471600",
-        "session_updated_unix": 1797048858
+        "created_at": "12/12/2026 02:36",
+        "session_token": "sess-4-1797053774850164100",
+        "session_updated_unix": 1797053774
       },
       {
         "id": 5,
@@ -389,9 +389,9 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 01:14",
-        "session_token": "sess-5-1797048858270471600",
-        "session_updated_unix": 1797048858
+        "created_at": "12/12/2026 02:36",
+        "session_token": "sess-5-1797053774849633100",
+        "session_updated_unix": 1797053774
       },
       {
         "id": 1,
@@ -402,7 +402,7 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 01:14",
+        "created_at": "12/12/2026 02:36",
         "session_token": ""
       }
     ],
@@ -420,7 +420,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-01",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 2,
@@ -435,7 +435,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-02",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 3,
@@ -450,7 +450,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-03",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 4,
@@ -465,7 +465,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-04",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 5,
@@ -480,7 +480,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-05",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 6,
@@ -495,7 +495,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-06",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 7,
@@ -510,7 +510,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-07",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 8,
@@ -525,7 +525,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-08",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 9,
@@ -540,7 +540,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-09",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 10,
@@ -555,7 +555,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-10",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 11,
@@ -570,7 +570,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-11",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 12,
@@ -585,7 +585,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-12",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 13,
@@ -600,7 +600,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-13",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 14,
@@ -615,7 +615,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-14",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 15,
@@ -630,7 +630,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-15",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 16,
@@ -645,7 +645,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-16",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 17,
@@ -660,7 +660,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-17",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 18,
@@ -675,7 +675,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-18",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 19,
@@ -690,7 +690,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-19",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 20,
@@ -705,7 +705,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-20",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 21,
@@ -720,7 +720,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-21",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 22,
@@ -735,7 +735,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-22",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 23,
@@ -750,7 +750,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-23",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 24,
@@ -765,7 +765,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-24",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 25,
@@ -780,7 +780,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-25",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 26,
@@ -795,7 +795,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-26",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 27,
@@ -810,7 +810,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-27",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 28,
@@ -825,7 +825,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-28",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 29,
@@ -840,7 +840,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-29",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       },
       {
         "id": 30,
@@ -855,7 +855,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-30",
         "current_total": 0,
-        "updated_at": "01:14"
+        "updated_at": "02:36"
       }
     ],
     "operating_cashiers": [
@@ -884,7 +884,7 @@
       "items": [],
       "featured_product_ids": [],
       "version": "v1-init",
-      "updated_at": "2026-12-12T01:14:18-03:00"
+      "updated_at": "2026-12-12T02:36:14-03:00"
     },
     "config_kv": {
       "allow_staff_edit_delivery_fee": "1",
@@ -893,7 +893,7 @@
       "default_delivery_fee": "8.00",
       "enable_service_fee": "1",
       "kiosk_tablet_quota": "0",
-      "operational_settings_updated_at": "2026-12-12T01:14:18-03:00",
+      "operational_settings_updated_at": "2026-12-12T02:36:14-03:00",
       "service_fee_pct": "10.00",
       "superadmin_pin_187199718_migrated": "1",
       "waiter_notify_schema_v1_init": "1",
@@ -906,7 +906,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "12/12/2026 01:14:18",
+    "exported_at": "12/12/2026 02:36:14",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 MERCADO / EMPÓRIO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
