@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "12/12/2026 03:15:18",
+  "exported_at": "12/12/2026 11:04:35",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "12/12/2026 03:15:18",
+    "exported_at": "12/12/2026 11:04:35",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -42,6 +42,8 @@
       "waiter_orders_tab_enabled": false,
       "show_prices_on_kitchen_ticket": false,
       "kitchen_item_font_size": "NORMAL",
+      "sidebar_auto_collapse_enabled": true,
+      "sidebar_auto_collapse_delay_ms": 400,
       "cashier_cards": [
         {
           "id": 1,
@@ -114,7 +116,7 @@
       "superapp_url": "https://teste.nexusistemas.app.br/app",
       "table_token_prefix": "TESTE",
       "environment_mode": "master_dev",
-      "installed_version": "v10.6.135",
+      "installed_version": "v10.6.136",
       "license": {
         "license_key": "",
         "client_name": "Cliente NexuSistemas",
@@ -157,10 +159,7 @@
       "menu_enable_promotions": true,
       "waiter_visible_categories": [
         137,
-        401,
-        138,
-        402,
-        403
+        138
       ],
       "waiter_hidden_categories": [
         0,
@@ -288,20 +287,47 @@
       "bot_msg_dispatched": "🛵💨 *SAIU PARA ENTREGA! (PEDIDO #{pedido})*\n\n{entregador_info} e já está a caminho de:\n📍 _{endereco}_\n\n🗺️ *Acompanhe em tempo real no mapa:*\n👉 {link_rastreio}\n{alerta_pagamento}",
       "whatsapp_proximity_notify_enabled": true,
       "whatsapp_proximity_radius_meters": 500,
-      "qr_table_secret": "f8c9673503ecafd17c5cfed1d22e903a6197e297f31131ed279c255ceed38df3",
+      "qr_table_secret": "13bb0a73ccd1b9c5acc41b1eac994f96e381b2e2116bd2c22cd50847ce209122",
       "qr_session_enabled": true,
       "qr_session_hours": 3,
       "qr_session_close_on_cashier_pay": true,
-      "cash_drawer_enabled": false,
+      "cash_drawer_enabled": true,
       "cash_drawer_mode": "PRINTER",
-      "cash_drawer_station_id": "",
+      "cash_drawer_station_id": "CAIXA_TCP_HTTP",
       "cash_drawer_protocol": "ESCPOS_PIN2",
       "cash_drawer_com_port": "",
       "cash_drawer_baud_rate": 9600,
-      "cash_drawer_shortcut_key": "Insert",
+      "cash_drawer_shortcut_key": "F9",
       "cash_drawer_auto_open_on_cash": true,
-      "cash_drawer_require_admin_manual": false
+      "cash_drawer_require_admin_manual": true
     },
+    "printer_stations": [
+      {
+        "id": "CAIXA_TCP_HTTP",
+        "name": "Caixa TCP HTTP",
+        "sector_label": "Caixa TCP HTTP",
+        "connection_type": "REDE",
+        "pc_name": "PC-COZINHA",
+        "windows_printer_name": "",
+        "printer_ip": "127.0.0.1",
+        "ip_address": "127.0.0.1",
+        "printer_port": 52248,
+        "port": 52248,
+        "columns": 48,
+        "paper_width_mm": 80,
+        "cut_paper_separately": false,
+        "print_waiter_calls": false,
+        "print_drinks": false,
+        "print_bill_closure": false,
+        "print_boutique": false,
+        "print_fiscal_notes": false,
+        "print_delivery_motoboy": false,
+        "failover_printer_id": "",
+        "check_buffer_after_write": false,
+        "active": true,
+        "enabled": true
+      }
+    ],
     "printer_routes": [
       {
         "category_id": 138,
@@ -328,32 +354,47 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 03:15",
+        "created_at": "12/12/2026 11:04",
         "session_token": ""
       },
       {
         "id": 3,
         "name": "NexuSistemas (Desenvolvedor Master)",
         "username": "nexus",
-        "pin": "$2a$10$RN0tKnGBuOhT/VAQwHMaPO4kkYWUex4g1AfZT2RAO3ssRGUvV2n6S",
+        "pin": "$2a$10$gj5ddLYosJ84bYF9ky0EXeOcwWG1TG.MaPF4UL7bJeMwbD0Ha1JAi",
         "role": "SUPER_ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 03:15",
-        "session_token": ""
+        "created_at": "12/12/2026 11:04",
+        "session_token": "sess-3-1797084275189333900",
+        "session_updated_unix": 1797084275
       },
       {
         "id": 4,
-        "name": "Admin Trigger",
-        "username": "adm_trig",
-        "pin": "9999",
+        "name": "Gerente Teste",
+        "username": "gerenteteste",
+        "pin": "9876",
         "role": "ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "",
-        "session_token": "tok-adm-trig"
+        "created_at": "12/12/2026 11:04",
+        "session_token": "sess-4-1797084275138878000",
+        "session_updated_unix": 1797084275
+      },
+      {
+        "id": 5,
+        "name": "Operador Caixa",
+        "username": "caixateste",
+        "pin": "2299",
+        "role": "CAIXA",
+        "table_number": 0,
+        "active": true,
+        "status": "APROVADO",
+        "created_at": "12/12/2026 11:04",
+        "session_token": "sess-5-1797084275137856300",
+        "session_updated_unix": 1797084275
       },
       {
         "id": 1,
@@ -364,7 +405,7 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "12/12/2026 03:15",
+        "created_at": "12/12/2026 11:04",
         "session_token": ""
       }
     ],
@@ -378,11 +419,11 @@
         "is_kiosk": false,
         "is_custom": false,
         "active": true,
-        "status": "OCUPADA",
+        "status": "LIVRE",
         "waiter_call": false,
         "qr_token": "TESTE-MESA-01",
-        "current_total": 24,
-        "updated_at": "03:15"
+        "current_total": 0,
+        "updated_at": "11:04"
       },
       {
         "id": 2,
@@ -397,7 +438,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-02",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 3,
@@ -412,7 +453,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-03",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 4,
@@ -427,7 +468,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-04",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 5,
@@ -438,11 +479,11 @@
         "is_kiosk": false,
         "is_custom": false,
         "active": true,
-        "status": "OCUPADA",
+        "status": "LIVRE",
         "waiter_call": false,
         "qr_token": "TESTE-MESA-05",
-        "current_total": 88,
-        "updated_at": "03:15"
+        "current_total": 0,
+        "updated_at": "11:04"
       },
       {
         "id": 6,
@@ -457,7 +498,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-06",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 7,
@@ -472,7 +513,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-07",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 8,
@@ -487,7 +528,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-08",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 9,
@@ -502,7 +543,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-09",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 10,
@@ -517,7 +558,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-10",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 11,
@@ -532,7 +573,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-11",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 12,
@@ -547,7 +588,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-12",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 13,
@@ -562,7 +603,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-13",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 14,
@@ -577,7 +618,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-14",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 15,
@@ -592,7 +633,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-15",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 16,
@@ -607,7 +648,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-16",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 17,
@@ -622,7 +663,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-17",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 18,
@@ -637,7 +678,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-18",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 19,
@@ -652,7 +693,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-19",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 20,
@@ -667,7 +708,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-20",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 21,
@@ -682,7 +723,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-21",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 22,
@@ -697,7 +738,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-22",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 23,
@@ -712,7 +753,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-23",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 24,
@@ -727,7 +768,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-24",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 25,
@@ -742,7 +783,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-25",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 26,
@@ -757,7 +798,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-26",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 27,
@@ -772,7 +813,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-27",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 28,
@@ -787,7 +828,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-28",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 29,
@@ -802,7 +843,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-29",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       },
       {
         "id": 30,
@@ -817,7 +858,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-30",
         "current_total": 0,
-        "updated_at": "03:15"
+        "updated_at": "11:04"
       }
     ],
     "operating_cashiers": [
@@ -846,12 +887,17 @@
       "items": [],
       "featured_product_ids": [],
       "version": "v1-init",
-      "updated_at": "2026-12-12T03:15:18-03:00"
+      "updated_at": "2026-12-12T11:04:35-03:00"
     },
     "config_kv": {
-      "catalog_mut_seq": "1669",
-      "catalog_version": "b7d1c990b4249e0b",
+      "allow_staff_edit_delivery_fee": "1",
+      "catalog_mut_seq": "1644",
+      "catalog_version": "0bdc80eac4086afd",
+      "default_delivery_fee": "8.00",
+      "enable_service_fee": "1",
       "kiosk_tablet_quota": "0",
+      "operational_settings_updated_at": "2026-12-12T11:04:35-03:00",
+      "service_fee_pct": "10.00",
       "superadmin_pin_187199718_migrated": "1",
       "waiter_notify_schema_v1_init": "1",
       "waiter_notify_trigger_v2_init": "1"
@@ -863,62 +909,10 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "12/12/2026 03:15:18",
+    "exported_at": "12/12/2026 11:04:35",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 MERCADO / EMPÓRIO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
-      {
-        "id": 401,
-        "name": "Pratos Cozinha",
-        "icon": "🍔",
-        "sector": "LANCHONETE",
-        "sector_abc": "COZINHA_GERAL",
-        "sort_order": 1,
-        "expedicao_dest": "NORMAL",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "kds_monitor_ids": [
-          1,
-          2
-        ],
-        "items": [
-          {
-            "id": 815,
-            "external_id": 0,
-            "category_id": 401,
-            "category_name": "Pratos Cozinha",
-            "sector": "LANCHONETE",
-            "sector_abc": "COZINHA_GERAL",
-            "name": "Combo Chapa+Fritadeira",
-            "description": "",
-            "price": 50,
-            "cost_price": 22.5,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": -1,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "NORMAL",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          }
-        ]
-      },
       {
         "id": 138,
         "name": "Bebidas",
@@ -933,139 +927,6 @@
         "waiter_notify_trigger": "ON_ORDER",
         "kds_monitor_ids": [],
         "items": null
-      },
-      {
-        "id": 402,
-        "name": "Sobremesas Sem KDS",
-        "icon": "🍨",
-        "sector": "LANCHONETE",
-        "sector_abc": "COZINHA_GERAL",
-        "sort_order": 2,
-        "expedicao_dest": "NORMAL",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "kds_monitor_ids": [],
-        "items": [
-          {
-            "id": 816,
-            "external_id": 0,
-            "category_id": 402,
-            "category_name": "Sobremesas Sem KDS",
-            "sector": "LANCHONETE",
-            "sector_abc": "COZINHA_GERAL",
-            "name": "Petit Gateau",
-            "description": "",
-            "price": 24,
-            "cost_price": 10.8,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": -1,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "NORMAL",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_ORDER",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          },
-          {
-            "id": 818,
-            "external_id": 0,
-            "category_id": 402,
-            "category_name": "Sobremesas Sem KDS",
-            "sector": "LANCHONETE",
-            "sector_abc": "COZINHA_GERAL",
-            "name": "Embalagem Oculta",
-            "description": "",
-            "price": 2,
-            "cost_price": 0.9,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": -1,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "NORMAL",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "ON_ORDER",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_ORDER",
-            "visible_days": [],
-            "sort_order": 2,
-            "active": true
-          }
-        ]
-      },
-      {
-        "id": 403,
-        "name": "Bebidas Geladas",
-        "icon": "🥤",
-        "sector": "LANCHONETE",
-        "sector_abc": "BAR_COPA",
-        "sort_order": 3,
-        "expedicao_dest": "EXTRA",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "kds_monitor_ids": [
-          3
-        ],
-        "items": [
-          {
-            "id": 817,
-            "external_id": 0,
-            "category_id": 403,
-            "category_name": "Bebidas Geladas",
-            "sector": "LANCHONETE",
-            "sector_abc": "BAR_COPA",
-            "name": "Chopp Pilsen",
-            "description": "",
-            "price": 14,
-            "cost_price": 6.3,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": -1,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "EXTRA",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_ORDER",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          }
-        ]
       },
       {
         "id": 900,
@@ -28261,138 +28122,6 @@
       }
     ],
     "products": [
-      {
-        "id": 815,
-        "external_id": 0,
-        "category_id": 401,
-        "category_name": "Pratos Cozinha",
-        "sector": "LANCHONETE",
-        "sector_abc": "COZINHA_GERAL",
-        "name": "Combo Chapa+Fritadeira",
-        "description": "",
-        "price": 50,
-        "cost_price": 22.5,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": -1,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "NORMAL",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 1,
-        "active": true
-      },
-      {
-        "id": 816,
-        "external_id": 0,
-        "category_id": 402,
-        "category_name": "Sobremesas Sem KDS",
-        "sector": "LANCHONETE",
-        "sector_abc": "COZINHA_GERAL",
-        "name": "Petit Gateau",
-        "description": "",
-        "price": 24,
-        "cost_price": 10.8,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": -1,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "NORMAL",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "visible_days": [],
-        "sort_order": 1,
-        "active": true
-      },
-      {
-        "id": 818,
-        "external_id": 0,
-        "category_id": 402,
-        "category_name": "Sobremesas Sem KDS",
-        "sector": "LANCHONETE",
-        "sector_abc": "COZINHA_GERAL",
-        "name": "Embalagem Oculta",
-        "description": "",
-        "price": 2,
-        "cost_price": 0.9,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": -1,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "NORMAL",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "ON_ORDER",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "visible_days": [],
-        "sort_order": 2,
-        "active": true
-      },
-      {
-        "id": 817,
-        "external_id": 0,
-        "category_id": 403,
-        "category_name": "Bebidas Geladas",
-        "sector": "LANCHONETE",
-        "sector_abc": "BAR_COPA",
-        "name": "Chopp Pilsen",
-        "description": "",
-        "price": 14,
-        "cost_price": 6.3,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": -1,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "EXTRA",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "visible_days": [],
-        "sort_order": 1,
-        "active": true
-      },
       {
         "id": 1,
         "external_id": 0,
