@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "13/12/2026 13:25:58",
+  "exported_at": "13/12/2026 13:26:03",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "13/12/2026 13:25:58",
+    "exported_at": "13/12/2026 13:26:03",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -19,7 +19,7 @@
       "card_color": "#12121a",
       "primary_color": "#d4af37",
       "secondary_color": "#f3d87d",
-      "license_status": "ATIVA",
+      "license_status": "SEM_LICENCA",
       "hide_license_badge_client": false,
       "module_delivery": true,
       "module_pickup": true,
@@ -119,18 +119,16 @@
       "environment_mode": "master_dev",
       "installed_version": "v10.7.7",
       "license": {
-        "license_key": "NXS2-eyJ2IjoyLCJraW5kIjoibGljZW5zZSIsImp0aSI6InRlc3QtanRpLXNlZWQiLCJzdG9yZV9zbHVnIjoiIiwiY2xpZW50X25hbWUiOiJUZXN0ZSBBdXRvUHJpbnQiLCJwbGFuX3R5cGUiOiIzMEQiLCJpc3N1ZWRfYXQiOjE3OTcxNzkxNTcsImV4cGlyZXNfYXQiOjE3OTk3NzExNTcsImFsbG93ZWRfbW9kdWxlcyI6WyJBTEwiXSwiYmluZF9tb2RlIjoic3RvcmUiLCJtYWNoaW5lX2hhc2giOiIiLCJvZmZsaW5lX2dyYWNlX2RheXMiOjEwfQ.n8axCFJ9lstfkF1aqdP7U76ng23OFNXl7AhRqlPB1Lv-7f7fz7ExbLe69xsE5AE5gzQNjW8mD2BYUfj_KVCLDw",
-        "client_name": "Teste AutoPrint",
-        "plan_type": "30D",
-        "expires_at": 1799771157,
-        "expires_at_label": "12/01/2027 13:25",
+        "license_key": "",
+        "client_name": "Cliente NexuSistemas",
+        "plan_type": "NENHUM",
+        "expires_at": 0,
+        "expires_at_label": "SEM PLANO ATIVO",
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 1797179157,
-        "status": "ATIVA",
-        "days_remaining": 30,
-        "jti": "test-jti-seed",
+        "last_clock_check": 0,
+        "status": "SEM_LICENCA",
         "bind_mode": "store",
         "offline_grace_days": 10
       }
@@ -141,7 +139,7 @@
       "printer_ip": "192.168.1.200",
       "printer_port": 9100,
       "auto_print_on_accept": true,
-      "auto_print_receipt_on_finalize": false,
+      "auto_print_receipt_on_finalize": true,
       "whatsapp_bot_phase": 1,
       "whatsapp_auto_reply_enabled": true,
       "whatsapp_auto_order_notify": true,
@@ -162,8 +160,7 @@
       "menu_enable_promotions": true,
       "waiter_visible_categories": [
         137,
-        138,
-        1
+        138
       ],
       "waiter_hidden_categories": [
         0,
@@ -277,7 +274,7 @@
       "unify_delivery_cut_separately": true,
       "extra_column_name": "Bebidas",
       "extra_column_emoji": "🥤",
-      "default_printer_station_id": "COZINHA_CHAPA",
+      "default_printer_station_id": "",
       "default_expedicao_dest": "NORMAL",
       "internal_split_mixed_orders": true,
       "external_skip_prep_extra_only": true,
@@ -291,32 +288,32 @@
       "bot_msg_dispatched": "🛵💨 *SAIU PARA ENTREGA! (PEDIDO #{pedido})*\n\n{entregador_info} e já está a caminho de:\n📍 _{endereco}_\n\n🗺️ *Acompanhe em tempo real no mapa:*\n👉 {link_rastreio}\n{alerta_pagamento}",
       "whatsapp_proximity_notify_enabled": true,
       "whatsapp_proximity_radius_meters": 500,
-      "qr_table_secret": "49ab56528d0aa2d9b3fda1e2fb2169fe09338a3135fc4778895491ce041574c2",
+      "qr_table_secret": "29fa3364146cfabd21ee51aa9ada71c1240e4e8e482aeed6929128b1f1e812f3",
       "qr_session_enabled": true,
       "qr_session_hours": 3,
       "qr_session_close_on_cashier_pay": true,
-      "cash_drawer_enabled": false,
+      "cash_drawer_enabled": true,
       "cash_drawer_mode": "PRINTER",
-      "cash_drawer_station_id": "",
+      "cash_drawer_station_id": "CAIXA_TCP_HTTP",
       "cash_drawer_protocol": "ESCPOS_PIN2",
       "cash_drawer_com_port": "",
       "cash_drawer_baud_rate": 9600,
-      "cash_drawer_shortcut_key": "Insert",
+      "cash_drawer_shortcut_key": "F9",
       "cash_drawer_auto_open_on_cash": true,
-      "cash_drawer_require_admin_manual": false
+      "cash_drawer_require_admin_manual": true
     },
     "printer_stations": [
       {
-        "id": "COZINHA_CHAPA",
-        "name": "Cozinha Chapa",
-        "sector_label": "COZINHA - LANCHES",
+        "id": "CAIXA_TCP_HTTP",
+        "name": "Caixa TCP HTTP",
+        "sector_label": "Caixa TCP HTTP",
         "connection_type": "REDE",
         "pc_name": "PC-COZINHA",
         "windows_printer_name": "",
         "printer_ip": "127.0.0.1",
         "ip_address": "127.0.0.1",
-        "printer_port": 58005,
-        "port": 58005,
+        "printer_port": 58016,
+        "port": 58016,
         "columns": 48,
         "paper_width_mm": 80,
         "cut_paper_separately": false,
@@ -325,31 +322,6 @@
         "print_bill_closure": false,
         "print_boutique": false,
         "print_fiscal_notes": false,
-        "print_delivery_motoboy": false,
-        "failover_printer_id": "",
-        "check_buffer_after_write": false,
-        "active": true,
-        "enabled": true
-      },
-      {
-        "id": "CAIXA_EXPEDICAO",
-        "name": "Caixa Principal",
-        "sector_label": "Caixa Principal",
-        "connection_type": "REDE",
-        "pc_name": "PC-COZINHA",
-        "windows_printer_name": "",
-        "printer_ip": "127.0.0.1",
-        "ip_address": "127.0.0.1",
-        "printer_port": 58004,
-        "port": 58004,
-        "columns": 48,
-        "paper_width_mm": 80,
-        "cut_paper_separately": false,
-        "print_waiter_calls": false,
-        "print_drinks": false,
-        "print_bill_closure": false,
-        "print_boutique": false,
-        "print_fiscal_notes": true,
         "print_delivery_motoboy": false,
         "failover_printer_id": "",
         "check_buffer_after_write": false,
@@ -383,33 +355,47 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "13/12/2026 13:25",
+        "created_at": "13/12/2026 13:26",
         "session_token": ""
       },
       {
         "id": 3,
         "name": "NexuSistemas (Desenvolvedor Master)",
         "username": "nexus",
-        "pin": "$2a$10$SeeI3cZHsGTANt5u8cCvCe41qMGGMLs.4YZ6OEjf0g40bYpCxto62",
+        "pin": "$2a$10$x2cwA2AqigOyvjYTrs/Fk.NOSrImxNxHJpzCLW7mszDr35FhEEovy",
         "role": "SUPER_ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "13/12/2026 13:25",
-        "session_token": ""
+        "created_at": "13/12/2026 13:26",
+        "session_token": "sess-3-1797179163812953100",
+        "session_updated_unix": 1797179163
       },
       {
         "id": 4,
-        "name": "Admin Teste",
-        "username": "adm_autoprint",
-        "pin": "1111",
+        "name": "Gerente Teste",
+        "username": "gerenteteste",
+        "pin": "9876",
         "role": "ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "13/12/2026 13:25",
-        "session_token": "sess-4-1797179157871556000",
-        "session_updated_unix": 1797179157
+        "created_at": "13/12/2026 13:26",
+        "session_token": "sess-4-1797179163756722700",
+        "session_updated_unix": 1797179163
+      },
+      {
+        "id": 5,
+        "name": "Operador Caixa",
+        "username": "caixateste",
+        "pin": "2299",
+        "role": "CAIXA",
+        "table_number": 0,
+        "active": true,
+        "status": "APROVADO",
+        "created_at": "13/12/2026 13:26",
+        "session_token": "sess-5-1797179163756722700",
+        "session_updated_unix": 1797179163
       },
       {
         "id": 1,
@@ -420,7 +406,7 @@
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "13/12/2026 13:25",
+        "created_at": "13/12/2026 13:26",
         "session_token": ""
       }
     ],
@@ -438,7 +424,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-01",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 2,
@@ -453,7 +439,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-02",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 3,
@@ -468,7 +454,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-03",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 4,
@@ -483,7 +469,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-04",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 5,
@@ -498,7 +484,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-05",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 6,
@@ -513,7 +499,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-06",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 7,
@@ -528,7 +514,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-07",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 8,
@@ -543,7 +529,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-08",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 9,
@@ -558,7 +544,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-09",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 10,
@@ -573,7 +559,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-10",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 11,
@@ -588,7 +574,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-11",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 12,
@@ -603,7 +589,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-12",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 13,
@@ -618,7 +604,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-13",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 14,
@@ -633,7 +619,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-14",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 15,
@@ -648,7 +634,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-15",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 16,
@@ -663,7 +649,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-16",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 17,
@@ -678,7 +664,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-17",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 18,
@@ -693,7 +679,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-18",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 19,
@@ -708,7 +694,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-19",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 20,
@@ -723,7 +709,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-20",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 21,
@@ -738,7 +724,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-21",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 22,
@@ -753,7 +739,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-22",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 23,
@@ -768,7 +754,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-23",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 24,
@@ -783,7 +769,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-24",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 25,
@@ -798,7 +784,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-25",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 26,
@@ -813,7 +799,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-26",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 27,
@@ -828,7 +814,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-27",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 28,
@@ -843,7 +829,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-28",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 29,
@@ -858,7 +844,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-29",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       },
       {
         "id": 30,
@@ -873,7 +859,7 @@
         "waiter_call": false,
         "qr_token": "TESTE-MESA-30",
         "current_total": 0,
-        "updated_at": "13:25"
+        "updated_at": "13:26"
       }
     ],
     "operating_cashiers": [
@@ -902,16 +888,16 @@
       "items": [],
       "featured_product_ids": [],
       "version": "v1-init",
-      "updated_at": "2026-12-13T13:25:57-03:00"
+      "updated_at": "2026-12-13T13:26:03-03:00"
     },
     "config_kv": {
       "allow_staff_edit_delivery_fee": "1",
-      "catalog_mut_seq": "1650",
-      "catalog_version": "0ce2ae1c22854fb7",
+      "catalog_mut_seq": "1644",
+      "catalog_version": "0bdc80eac4086afd",
       "default_delivery_fee": "8.00",
       "enable_service_fee": "1",
       "kiosk_tablet_quota": "0",
-      "operational_settings_updated_at": "2026-12-13T13:25:57-03:00",
+      "operational_settings_updated_at": "2026-12-13T13:26:03-03:00",
       "service_fee_pct": "10.00",
       "superadmin_pin_187199718_migrated": "1",
       "waiter_notify_schema_v1_init": "1",
@@ -924,7 +910,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "13/12/2026 13:25:58",
+    "exported_at": "13/12/2026 13:26:03",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 MERCADO / EMPÓRIO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
@@ -28134,88 +28120,6 @@
             "active": true
           }
         ]
-      },
-      {
-        "id": 1,
-        "name": "Lanches",
-        "icon": "🍔",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "sort_order": 4,
-        "expedicao_dest": "",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "kds_monitor_ids": [],
-        "items": [
-          {
-            "id": 815,
-            "external_id": 0,
-            "category_id": 1,
-            "category_name": "Lanches",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "X-Bacon Teste",
-            "description": "",
-            "price": 32,
-            "cost_price": 14.4,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 30,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "COZINHA_CHAPA",
-            "expedicao_dest": "",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          },
-          {
-            "id": 816,
-            "external_id": 0,
-            "category_id": 1,
-            "category_name": "Porcoes",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "Porcao Fritas",
-            "description": "",
-            "price": 45,
-            "cost_price": 20.25,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 30,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "COZINHA_CHAPA",
-            "expedicao_dest": "",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 2,
-            "active": true
-          }
-        ]
       }
     ],
     "products": [
@@ -55393,72 +55297,6 @@
         "waiter_notify_trigger": "ON_READY",
         "visible_days": [],
         "sort_order": 0,
-        "active": true
-      },
-      {
-        "id": 815,
-        "external_id": 0,
-        "category_id": 1,
-        "category_name": "Lanches",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "X-Bacon Teste",
-        "description": "",
-        "price": 32,
-        "cost_price": 14.4,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 30,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "COZINHA_CHAPA",
-        "expedicao_dest": "",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 1,
-        "active": true
-      },
-      {
-        "id": 816,
-        "external_id": 0,
-        "category_id": 1,
-        "category_name": "Porcoes",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "Porcao Fritas",
-        "description": "",
-        "price": 45,
-        "cost_price": 20.25,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 30,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "COZINHA_CHAPA",
-        "expedicao_dest": "",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 2,
         "active": true
       }
     ],
