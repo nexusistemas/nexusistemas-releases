@@ -39,8 +39,8 @@
   "manual_force": false,
   "release_notes": "v10.6.138 (Build APK #354): SuperApp NexuSistemas (Wi-Fi LAN e 4G com Download Direto e Tablet Kiosk aprimorado).",
   "remote_url": "https://teste.nexusistemas.app.br",
-  "server_build": 357,
-  "server_version": "10.6.139",
+  "server_build": 359,
+  "server_version": "10.6.141",
   "sha256": "b6b9d2a266b238ac6a4f7891d52438f3359b6efa917f58a178d24308d3c3b81f",
   "staging_apk": {
     "apk_exists": true,
