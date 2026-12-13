@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "13/12/2026 11:12:06",
+  "exported_at": "13/12/2026 11:12:29",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "13/12/2026 11:12:06",
+    "exported_at": "13/12/2026 11:12:29",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -19,7 +19,7 @@
       "card_color": "#12121a",
       "primary_color": "#d4af37",
       "secondary_color": "#f3d87d",
-      "license_status": "SEM_LICENCA",
+      "license_status": "ATIVA",
       "hide_license_badge_client": false,
       "module_delivery": true,
       "module_pickup": true,
@@ -33,8 +33,8 @@
       "module_nfce": true,
       "nfce_enabled": false,
       "module_Waiter_app": true,
-      "tablet_comanda_mode": "HIBRIDO",
-      "mesa_qr_comanda_mode": "nome_cel",
+      "tablet_comanda_mode": "QR_CODE",
+      "mesa_qr_comanda_mode": "qr_only",
       "tablet_qr_require_customer_first_order": false,
       "mesa_qr_require_customer_first_order": false,
       "waiter_qr_require_customer_first_order": false,
@@ -119,16 +119,18 @@
       "environment_mode": "master_dev",
       "installed_version": "v10.7.7",
       "license": {
-        "license_key": "",
-        "client_name": "Cliente NexuSistemas",
-        "plan_type": "NENHUM",
-        "expires_at": 0,
-        "expires_at_label": "SEM PLANO ATIVO",
+        "license_key": "NXS2-eyJ2IjoyLCJraW5kIjoibGljZW5zZSIsImp0aSI6InRlc3QtanRpLXNlZWQiLCJzdG9yZV9zbHVnIjoiIiwiY2xpZW50X25hbWUiOiJUZXN0ZSBRUiIsInBsYW5fdHlwZSI6IjMwRCIsImlzc3VlZF9hdCI6MTc5NzE3MTE0OSwiZXhwaXJlc19hdCI6MTc5OTc2MzE0OSwiYWxsb3dlZF9tb2R1bGVzIjpbIkFMTCJdLCJiaW5kX21vZGUiOiJzdG9yZSIsIm1hY2hpbmVfaGFzaCI6IiIsIm9mZmxpbmVfZ3JhY2VfZGF5cyI6MTB9.oBUKKyDMrQ6TxntKWvenZ18YVHDR2kL39rlvHY_BXg6Z-zzDxirEfV5M5IjdYLV_NenhNsg-BjK4g47kvOIkCA",
+        "client_name": "Teste QR",
+        "plan_type": "30D",
+        "expires_at": 1799763149,
+        "expires_at_label": "12/01/2027 11:12",
         "allowed_modules": [
           "ALL"
         ],
-        "last_clock_check": 0,
-        "status": "SEM_LICENCA",
+        "last_clock_check": 1797171149,
+        "status": "ATIVA",
+        "days_remaining": 30,
+        "jti": "test-jti-seed",
         "bind_mode": "store",
         "offline_grace_days": 10
       }
@@ -160,8 +162,7 @@
       "menu_enable_promotions": true,
       "waiter_visible_categories": [
         137,
-        138,
-        180
+        138
       ],
       "waiter_hidden_categories": [
         0,
@@ -179,7 +180,7 @@
       "service_fee_area_mercado": true,
       "operating_hours": {
         "auto_schedule_enabled": false,
-        "manual_override_mode": "AUTO",
+        "manual_override_mode": "FORCE_OPEN",
         "days": [
           {
             "day_of_week": 1,
@@ -241,7 +242,7 @@
       },
       "is_open_now": true,
       "closed_reason_message": "",
-      "today_hours_label": "Domingo: 18:00 às 23:30",
+      "today_hours_label": "Domingo: 18:00 às 23:30 (Aberto Manualmente)",
       "ai_order_bot_enabled": false,
       "ai_enabled": false,
       "ai_provider": "GEMINI_2_5_FLASH",
@@ -289,7 +290,7 @@
       "bot_msg_dispatched": "🛵💨 *SAIU PARA ENTREGA! (PEDIDO #{pedido})*\n\n{entregador_info} e já está a caminho de:\n📍 _{endereco}_\n\n🗺️ *Acompanhe em tempo real no mapa:*\n👉 {link_rastreio}\n{alerta_pagamento}",
       "whatsapp_proximity_notify_enabled": true,
       "whatsapp_proximity_radius_meters": 500,
-      "qr_table_secret": "65aacbea6804fb229835a756ac2f4c993afb36c79993e32c1ac8b2237f117bb9",
+      "qr_table_secret": "41aca1f8a365e9bab4cb946f76d6ed9dfd474e9e73c96ac7238b3572da168732",
       "qr_session_enabled": true,
       "qr_session_hours": 3,
       "qr_session_close_on_cashier_pay": true,
@@ -317,13 +318,6 @@
         "printer_station_id": "BALCAO",
         "printer_station_name": "BALCAO",
         "printer_name": "BALCAO"
-      },
-      {
-        "category_id": 180,
-        "category_name": "Burgers",
-        "printer_station_id": "COZINHA_CHAPA",
-        "printer_station_name": "COZINHA_CHAPA",
-        "printer_name": "COZINHA_CHAPA"
       }
     ],
     "users": [
@@ -343,7 +337,7 @@
         "id": 3,
         "name": "NexuSistemas (Desenvolvedor Master)",
         "username": "nexus",
-        "pin": "$2a$10$4hEcZFfo.q.Vh5CZdfKX.OoyI.IgvhESfOpvNM5FRnbj8T33j6kgO",
+        "pin": "$2a$10$NHuJyuImaBQJiBT3dTLG2OT4FWhlCZulO9MZEuYyhYN0SVrlcwWhi",
         "role": "SUPER_ADMIN",
         "table_number": 0,
         "active": true,
@@ -353,15 +347,51 @@
       },
       {
         "id": 4,
-        "name": "Admin Cache",
-        "username": "adm_cache",
+        "name": "Super Admin Teste",
+        "username": "nexus_test",
+        "pin": "187199718",
+        "role": "SUPER_ADMIN",
+        "table_number": 0,
+        "active": true,
+        "status": "APROVADO",
+        "created_at": "",
+        "session_token": "tok-sa-test"
+      },
+      {
+        "id": 5,
+        "name": "Admin Loja Teste",
+        "username": "adm_loja",
         "pin": "9999",
         "role": "ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
         "created_at": "",
-        "session_token": "tok-adm-cache"
+        "session_token": "tok-adm-test"
+      },
+      {
+        "id": 6,
+        "name": "Caixa Teste",
+        "username": "caixa_test",
+        "pin": "2222",
+        "role": "CAIXA",
+        "table_number": 0,
+        "active": true,
+        "status": "APROVADO",
+        "created_at": "",
+        "session_token": "tok-caixa-test"
+      },
+      {
+        "id": 7,
+        "name": "Garcom Teste",
+        "username": "garcom_test",
+        "pin": "3333",
+        "role": "GARCOM",
+        "table_number": 0,
+        "active": true,
+        "status": "APROVADO",
+        "created_at": "",
+        "session_token": "tok-garcom-test"
       },
       {
         "id": 1,
@@ -383,12 +413,12 @@
         "label": "MESA 01",
         "complement": "",
         "origin_prefix": "",
-        "is_kiosk": false,
+        "is_kiosk": true,
         "is_custom": false,
         "active": true,
         "status": "OCUPADA",
         "waiter_call": false,
-        "qr_token": "TESTE-MESA-01",
+        "qr_token": "",
         "current_total": 32,
         "updated_at": "11:12"
       },
@@ -854,54 +884,58 @@
       "items": [],
       "featured_product_ids": [],
       "version": "v1-init",
-      "updated_at": "2026-12-13T11:12:05-03:00"
+      "updated_at": "2026-12-13T11:12:29-03:00"
     },
     "config_kv": {
-      "catalog_mut_seq": "1659",
-      "catalog_version": "39e73d157b53c28d",
+      "allow_staff_edit_delivery_fee": "1",
+      "catalog_mut_seq": "3281",
+      "catalog_version": "a67f44916000a97c",
+      "default_delivery_fee": "8.00",
+      "enable_service_fee": "1",
       "kiosk_tablet_quota": "0",
+      "operational_settings_updated_at": "2026-12-13T11:12:29-03:00",
+      "service_fee_pct": "10.00",
       "superadmin_pin_187199718_migrated": "1",
       "waiter_notify_schema_v1_init": "1",
       "waiter_notify_trigger_v2_init": "1"
     },
     "aux_files": {
+      "branding_name.txt": "NexuSistemas",
       "tunnel_url.txt": "https://teste.nexusistemas.app.br"
     }
   },
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "13/12/2026 11:12:06",
+    "exported_at": "13/12/2026 11:12:29",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 MERCADO / EMPÓRIO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
       {
-        "id": 138,
-        "name": "Bebidas",
-        "icon": "🥤",
-        "sector": "HAMBURGUERIA",
+        "id": 501,
+        "name": "Lanches",
+        "icon": "🍔",
+        "sector": "LANCHONETE",
         "sector_abc": "HAMBURGUERIA",
-        "sort_order": 2,
-        "expedicao_dest": "",
-        "is_system_category": true,
+        "sort_order": 1,
+        "expedicao_dest": "NORMAL",
+        "is_system_category": false,
         "is_active": true,
         "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
-        "kds_monitor_ids": [
-          2
-        ],
+        "waiter_notify_trigger": "ON_READY",
+        "kds_monitor_ids": [],
         "items": [
           {
-            "id": 816,
+            "id": 815,
             "external_id": 0,
-            "category_id": 138,
-            "category_name": "Bebidas",
+            "category_id": 501,
+            "category_name": "Lanches",
             "sector": "HAMBURGUERIA",
             "sector_abc": "HAMBURGUERIA",
-            "name": "Soda Italiana",
+            "name": "Burger QR Teste",
             "description": "",
-            "price": 14,
-            "cost_price": 6.3,
+            "price": 32,
+            "cost_price": 14.4,
             "ean13": "",
             "is_weighted": false,
             "ncm": "21069090",
@@ -909,7 +943,7 @@
             "cfop": "5102",
             "image_url": "",
             "modifier_groups": [],
-            "stock_qty": 30,
+            "stock_qty": 29,
             "min_stock": 5,
             "track_stock": true,
             "hide_in_delivery": false,
@@ -919,12 +953,27 @@
             "kds_monitor_ids": [],
             "waiter_notify_mode": "INHERIT",
             "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_ORDER",
+            "waiter_notify_trigger": "ON_READY",
             "visible_days": [],
             "sort_order": 1,
             "active": true
           }
         ]
+      },
+      {
+        "id": 138,
+        "name": "Bebidas",
+        "icon": "🥤",
+        "sector": "HAMBURGUERIA",
+        "sector_abc": "MERCADO_BEBIDAS",
+        "sort_order": 2,
+        "expedicao_dest": "",
+        "is_system_category": true,
+        "is_active": true,
+        "waiter_notify_enabled": true,
+        "waiter_notify_trigger": "ON_ORDER",
+        "kds_monitor_ids": [],
+        "items": null
       },
       {
         "id": 900,
@@ -28117,71 +28166,20 @@
             "active": true
           }
         ]
-      },
-      {
-        "id": 180,
-        "name": "Burgers",
-        "icon": "🍔",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "sort_order": 4,
-        "expedicao_dest": "",
-        "is_system_category": false,
-        "is_active": true,
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "kds_monitor_ids": [
-          1
-        ],
-        "items": [
-          {
-            "id": 815,
-            "external_id": 0,
-            "category_id": 180,
-            "category_name": "Burgers",
-            "sector": "HAMBURGUERIA",
-            "sector_abc": "HAMBURGUERIA",
-            "name": "Smash Burger",
-            "description": "",
-            "price": 32,
-            "cost_price": 14.4,
-            "ean13": "",
-            "is_weighted": false,
-            "ncm": "21069090",
-            "cest": "1709900",
-            "cfop": "5102",
-            "image_url": "",
-            "modifier_groups": [],
-            "stock_qty": 29,
-            "min_stock": 5,
-            "track_stock": true,
-            "hide_in_delivery": false,
-            "printer_station_id": "",
-            "expedicao_dest": "",
-            "kds_mode": "INHERIT",
-            "kds_monitor_ids": [],
-            "waiter_notify_mode": "INHERIT",
-            "waiter_notify_enabled": true,
-            "waiter_notify_trigger": "ON_READY",
-            "visible_days": [],
-            "sort_order": 1,
-            "active": true
-          }
-        ]
       }
     ],
     "products": [
       {
-        "id": 816,
+        "id": 815,
         "external_id": 0,
-        "category_id": 138,
-        "category_name": "Bebidas",
+        "category_id": 501,
+        "category_name": "Lanches",
         "sector": "HAMBURGUERIA",
         "sector_abc": "HAMBURGUERIA",
-        "name": "Soda Italiana",
+        "name": "Burger QR Teste",
         "description": "",
-        "price": 14,
-        "cost_price": 6.3,
+        "price": 32,
+        "cost_price": 14.4,
         "ean13": "",
         "is_weighted": false,
         "ncm": "21069090",
@@ -28189,7 +28187,7 @@
         "cfop": "5102",
         "image_url": "",
         "modifier_groups": [],
-        "stock_qty": 30,
+        "stock_qty": 29,
         "min_stock": 5,
         "track_stock": true,
         "hide_in_delivery": false,
@@ -28199,7 +28197,7 @@
         "kds_monitor_ids": [],
         "waiter_notify_mode": "INHERIT",
         "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_ORDER",
+        "waiter_notify_trigger": "ON_READY",
         "visible_days": [],
         "sort_order": 1,
         "active": true
@@ -55378,39 +55376,6 @@
         "waiter_notify_trigger": "ON_READY",
         "visible_days": [],
         "sort_order": 0,
-        "active": true
-      },
-      {
-        "id": 815,
-        "external_id": 0,
-        "category_id": 180,
-        "category_name": "Burgers",
-        "sector": "HAMBURGUERIA",
-        "sector_abc": "HAMBURGUERIA",
-        "name": "Smash Burger",
-        "description": "",
-        "price": 32,
-        "cost_price": 14.4,
-        "ean13": "",
-        "is_weighted": false,
-        "ncm": "21069090",
-        "cest": "1709900",
-        "cfop": "5102",
-        "image_url": "",
-        "modifier_groups": [],
-        "stock_qty": 29,
-        "min_stock": 5,
-        "track_stock": true,
-        "hide_in_delivery": false,
-        "printer_station_id": "",
-        "expedicao_dest": "",
-        "kds_mode": "INHERIT",
-        "kds_monitor_ids": [],
-        "waiter_notify_mode": "INHERIT",
-        "waiter_notify_enabled": true,
-        "waiter_notify_trigger": "ON_READY",
-        "visible_days": [],
-        "sort_order": 1,
         "active": true
       }
     ],
