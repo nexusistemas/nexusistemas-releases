@@ -1,10 +1,10 @@
 {
   "bundle_version": "NEXUS_FULL_BACKUP_V1",
-  "exported_at": "13/12/2026 13:26:03",
+  "exported_at": "13/12/2026 13:26:30",
   "store_name": "NexuSistemas",
   "profile": {
     "bundle_version": "NEXUS_STORE_PROFILE_V1",
-    "exported_at": "13/12/2026 13:26:03",
+    "exported_at": "13/12/2026 13:26:30",
     "store_name": "NexuSistemas",
     "branding": {
       "company_name": "NexuSistemas",
@@ -160,7 +160,8 @@
       "menu_enable_promotions": true,
       "waiter_visible_categories": [
         137,
-        138
+        138,
+        180
       ],
       "waiter_hidden_categories": [
         0,
@@ -288,47 +289,20 @@
       "bot_msg_dispatched": "🛵💨 *SAIU PARA ENTREGA! (PEDIDO #{pedido})*\n\n{entregador_info} e já está a caminho de:\n📍 _{endereco}_\n\n🗺️ *Acompanhe em tempo real no mapa:*\n👉 {link_rastreio}\n{alerta_pagamento}",
       "whatsapp_proximity_notify_enabled": true,
       "whatsapp_proximity_radius_meters": 500,
-      "qr_table_secret": "29fa3364146cfabd21ee51aa9ada71c1240e4e8e482aeed6929128b1f1e812f3",
+      "qr_table_secret": "2cb27620ff3a2be853a8b882bea34d4a2b88d46e68551315271d67334351f8e7",
       "qr_session_enabled": true,
       "qr_session_hours": 3,
       "qr_session_close_on_cashier_pay": true,
-      "cash_drawer_enabled": true,
+      "cash_drawer_enabled": false,
       "cash_drawer_mode": "PRINTER",
-      "cash_drawer_station_id": "CAIXA_TCP_HTTP",
+      "cash_drawer_station_id": "",
       "cash_drawer_protocol": "ESCPOS_PIN2",
       "cash_drawer_com_port": "",
       "cash_drawer_baud_rate": 9600,
-      "cash_drawer_shortcut_key": "F9",
+      "cash_drawer_shortcut_key": "Insert",
       "cash_drawer_auto_open_on_cash": true,
-      "cash_drawer_require_admin_manual": true
+      "cash_drawer_require_admin_manual": false
     },
-    "printer_stations": [
-      {
-        "id": "CAIXA_TCP_HTTP",
-        "name": "Caixa TCP HTTP",
-        "sector_label": "Caixa TCP HTTP",
-        "connection_type": "REDE",
-        "pc_name": "PC-COZINHA",
-        "windows_printer_name": "",
-        "printer_ip": "127.0.0.1",
-        "ip_address": "127.0.0.1",
-        "printer_port": 58016,
-        "port": 58016,
-        "columns": 48,
-        "paper_width_mm": 80,
-        "cut_paper_separately": false,
-        "print_waiter_calls": false,
-        "print_drinks": false,
-        "print_bill_closure": false,
-        "print_boutique": false,
-        "print_fiscal_notes": false,
-        "print_delivery_motoboy": false,
-        "failover_printer_id": "",
-        "check_buffer_after_write": false,
-        "active": true,
-        "enabled": true
-      }
-    ],
     "printer_routes": [
       {
         "category_id": 138,
@@ -343,6 +317,13 @@
         "printer_station_id": "BALCAO",
         "printer_station_name": "BALCAO",
         "printer_name": "BALCAO"
+      },
+      {
+        "category_id": 180,
+        "category_name": "Burgers",
+        "printer_station_id": "COZINHA_CHAPA",
+        "printer_station_name": "COZINHA_CHAPA",
+        "printer_name": "COZINHA_CHAPA"
       }
     ],
     "users": [
@@ -362,40 +343,25 @@
         "id": 3,
         "name": "NexuSistemas (Desenvolvedor Master)",
         "username": "nexus",
-        "pin": "$2a$10$x2cwA2AqigOyvjYTrs/Fk.NOSrImxNxHJpzCLW7mszDr35FhEEovy",
+        "pin": "$2a$10$pWQy8sccsH0WUVa4Mz/HAe9jjh0wVCjNbGVfM4nva2p1duq9JASZy",
         "role": "SUPER_ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
         "created_at": "13/12/2026 13:26",
-        "session_token": "sess-3-1797179163812953100",
-        "session_updated_unix": 1797179163
+        "session_token": ""
       },
       {
         "id": 4,
-        "name": "Gerente Teste",
-        "username": "gerenteteste",
-        "pin": "9876",
+        "name": "Admin Cache",
+        "username": "adm_cache",
+        "pin": "9999",
         "role": "ADMIN",
         "table_number": 0,
         "active": true,
         "status": "APROVADO",
-        "created_at": "13/12/2026 13:26",
-        "session_token": "sess-4-1797179163756722700",
-        "session_updated_unix": 1797179163
-      },
-      {
-        "id": 5,
-        "name": "Operador Caixa",
-        "username": "caixateste",
-        "pin": "2299",
-        "role": "CAIXA",
-        "table_number": 0,
-        "active": true,
-        "status": "APROVADO",
-        "created_at": "13/12/2026 13:26",
-        "session_token": "sess-5-1797179163756722700",
-        "session_updated_unix": 1797179163
+        "created_at": "",
+        "session_token": "tok-adm-cache"
       },
       {
         "id": 1,
@@ -420,10 +386,10 @@
         "is_kiosk": false,
         "is_custom": false,
         "active": true,
-        "status": "LIVRE",
+        "status": "OCUPADA",
         "waiter_call": false,
         "qr_token": "TESTE-MESA-01",
-        "current_total": 0,
+        "current_total": 32,
         "updated_at": "13:26"
       },
       {
@@ -888,17 +854,12 @@
       "items": [],
       "featured_product_ids": [],
       "version": "v1-init",
-      "updated_at": "2026-12-13T13:26:03-03:00"
+      "updated_at": "2026-12-13T13:26:30-03:00"
     },
     "config_kv": {
-      "allow_staff_edit_delivery_fee": "1",
-      "catalog_mut_seq": "1644",
-      "catalog_version": "0bdc80eac4086afd",
-      "default_delivery_fee": "8.00",
-      "enable_service_fee": "1",
+      "catalog_mut_seq": "1659",
+      "catalog_version": "39e73d157b53c28d",
       "kiosk_tablet_quota": "0",
-      "operational_settings_updated_at": "2026-12-13T13:26:03-03:00",
-      "service_fee_pct": "10.00",
       "superadmin_pin_187199718_migrated": "1",
       "waiter_notify_schema_v1_init": "1",
       "waiter_notify_trigger_v2_init": "1"
@@ -910,7 +871,7 @@
   "catalog": {
     "export_version": "NEXUS_CATALOG_V1",
     "format_version": "NEXUS_CATALOG_V1",
-    "exported_at": "13/12/2026 13:26:03",
+    "exported_at": "13/12/2026 13:26:30",
     "area_scope": "ALL",
     "area_label": "Ambas as Áreas (🍔 CARDÁPIO + 🥩 MERCADO / EMPÓRIO (+ LEITOR EAN-13 \u0026 BALANÇA))",
     "categories": [
@@ -919,15 +880,51 @@
         "name": "Bebidas",
         "icon": "🥤",
         "sector": "HAMBURGUERIA",
-        "sector_abc": "MERCADO_BEBIDAS",
+        "sector_abc": "HAMBURGUERIA",
         "sort_order": 2,
         "expedicao_dest": "",
         "is_system_category": true,
         "is_active": true,
         "waiter_notify_enabled": true,
         "waiter_notify_trigger": "ON_ORDER",
-        "kds_monitor_ids": [],
-        "items": null
+        "kds_monitor_ids": [
+          2
+        ],
+        "items": [
+          {
+            "id": 816,
+            "external_id": 0,
+            "category_id": 138,
+            "category_name": "Bebidas",
+            "sector": "HAMBURGUERIA",
+            "sector_abc": "HAMBURGUERIA",
+            "name": "Soda Italiana",
+            "description": "",
+            "price": 14,
+            "cost_price": 6.3,
+            "ean13": "",
+            "is_weighted": false,
+            "ncm": "21069090",
+            "cest": "1709900",
+            "cfop": "5102",
+            "image_url": "",
+            "modifier_groups": [],
+            "stock_qty": 30,
+            "min_stock": 5,
+            "track_stock": true,
+            "hide_in_delivery": false,
+            "printer_station_id": "",
+            "expedicao_dest": "",
+            "kds_mode": "INHERIT",
+            "kds_monitor_ids": [],
+            "waiter_notify_mode": "INHERIT",
+            "waiter_notify_enabled": true,
+            "waiter_notify_trigger": "ON_ORDER",
+            "visible_days": [],
+            "sort_order": 1,
+            "active": true
+          }
+        ]
       },
       {
         "id": 900,
@@ -28120,9 +28117,93 @@
             "active": true
           }
         ]
+      },
+      {
+        "id": 180,
+        "name": "Burgers",
+        "icon": "🍔",
+        "sector": "HAMBURGUERIA",
+        "sector_abc": "HAMBURGUERIA",
+        "sort_order": 4,
+        "expedicao_dest": "",
+        "is_system_category": false,
+        "is_active": true,
+        "waiter_notify_enabled": true,
+        "waiter_notify_trigger": "ON_READY",
+        "kds_monitor_ids": [
+          1
+        ],
+        "items": [
+          {
+            "id": 815,
+            "external_id": 0,
+            "category_id": 180,
+            "category_name": "Burgers",
+            "sector": "HAMBURGUERIA",
+            "sector_abc": "HAMBURGUERIA",
+            "name": "Smash Burger",
+            "description": "",
+            "price": 32,
+            "cost_price": 14.4,
+            "ean13": "",
+            "is_weighted": false,
+            "ncm": "21069090",
+            "cest": "1709900",
+            "cfop": "5102",
+            "image_url": "",
+            "modifier_groups": [],
+            "stock_qty": 29,
+            "min_stock": 5,
+            "track_stock": true,
+            "hide_in_delivery": false,
+            "printer_station_id": "",
+            "expedicao_dest": "",
+            "kds_mode": "INHERIT",
+            "kds_monitor_ids": [],
+            "waiter_notify_mode": "INHERIT",
+            "waiter_notify_enabled": true,
+            "waiter_notify_trigger": "ON_READY",
+            "visible_days": [],
+            "sort_order": 1,
+            "active": true
+          }
+        ]
       }
     ],
     "products": [
+      {
+        "id": 816,
+        "external_id": 0,
+        "category_id": 138,
+        "category_name": "Bebidas",
+        "sector": "HAMBURGUERIA",
+        "sector_abc": "HAMBURGUERIA",
+        "name": "Soda Italiana",
+        "description": "",
+        "price": 14,
+        "cost_price": 6.3,
+        "ean13": "",
+        "is_weighted": false,
+        "ncm": "21069090",
+        "cest": "1709900",
+        "cfop": "5102",
+        "image_url": "",
+        "modifier_groups": [],
+        "stock_qty": 30,
+        "min_stock": 5,
+        "track_stock": true,
+        "hide_in_delivery": false,
+        "printer_station_id": "",
+        "expedicao_dest": "",
+        "kds_mode": "INHERIT",
+        "kds_monitor_ids": [],
+        "waiter_notify_mode": "INHERIT",
+        "waiter_notify_enabled": true,
+        "waiter_notify_trigger": "ON_ORDER",
+        "visible_days": [],
+        "sort_order": 1,
+        "active": true
+      },
       {
         "id": 1,
         "external_id": 0,
@@ -55297,6 +55378,39 @@
         "waiter_notify_trigger": "ON_READY",
         "visible_days": [],
         "sort_order": 0,
+        "active": true
+      },
+      {
+        "id": 815,
+        "external_id": 0,
+        "category_id": 180,
+        "category_name": "Burgers",
+        "sector": "HAMBURGUERIA",
+        "sector_abc": "HAMBURGUERIA",
+        "name": "Smash Burger",
+        "description": "",
+        "price": 32,
+        "cost_price": 14.4,
+        "ean13": "",
+        "is_weighted": false,
+        "ncm": "21069090",
+        "cest": "1709900",
+        "cfop": "5102",
+        "image_url": "",
+        "modifier_groups": [],
+        "stock_qty": 29,
+        "min_stock": 5,
+        "track_stock": true,
+        "hide_in_delivery": false,
+        "printer_station_id": "",
+        "expedicao_dest": "",
+        "kds_mode": "INHERIT",
+        "kds_monitor_ids": [],
+        "waiter_notify_mode": "INHERIT",
+        "waiter_notify_enabled": true,
+        "waiter_notify_trigger": "ON_READY",
+        "visible_days": [],
+        "sort_order": 1,
         "active": true
       }
     ],
